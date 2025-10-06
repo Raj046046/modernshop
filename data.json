@@ -1,0 +1,409 @@
+{
+  "users": {
+    "Raj": {
+      "username": "Raj",
+      "password": "scrypt:32768:8:1$b8HdyBXhvbs3k9th$4a925fc729717476c5767b7893c9d66f0c172f4d268bba592b418278dec88d8c06b068a5f931ea323b00c6b71052f3795ba371ed35ea0da44ca25b4e9066149c",
+      "email": "admin@shop.com",
+      "role": "admin",
+      "created_at": "2025-10-06T05:22:09.687776"
+    },
+    "Amit": {
+      "username": "Amit",
+      "password": "scrypt:32768:8:1$3Ti9fBzsIFNlULxj$5db7529e523f6ab78224459b98cf4cf80154c24c1aac3938147ee591b5555110b4f26250a1c24331a2ddc9902ad26a686b786f3bc169cfa2b48703848fe097f0",
+      "email": "reg@gmail.com",
+      "role": "user",
+      "created_at": "2025-10-06T05:22:09.775740"
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 799,
+      "description": "Soft premium cotton t-shirt available in multiple colors. Perfect for daily wear with breathable fabric.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "stock": 50,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Formal Dress Shirt",
+      "category": "Clothing",
+      "price": 1499,
+      "description": "Classic formal shirt perfect for office wear. Wrinkle-free fabric ensures you look sharp all day.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "stock": 55,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Casual Polo Shirt",
+      "category": "Clothing",
+      "price": 1199,
+      "description": "Comfortable polo shirt for casual outings. Features a modern fit and stylish design.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "stock": 60,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Graphic Print T-Shirt",
+      "category": "Clothing",
+      "price": 899,
+      "description": "Trendy graphic print t-shirt with unique designs. Express your style with bold graphics.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "stock": 65,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "Slim Fit Jeans",
+      "category": "Jeans & Trousers",
+      "price": 1899,
+      "description": "Comfortable slim fit denim jeans. Modern cut that flatters your silhouette.",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
+      "stock": 50,
+      "featured": true
+    },
+    {
+      "id": 6,
+      "name": "Straight Fit Jeans",
+      "category": "Jeans & Trousers",
+      "price": 1799,
+      "description": "Classic straight fit jeans. Timeless style that works for any occasion.",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
+      "stock": 55,
+      "featured": true
+    },
+    {
+      "id": 7,
+      "name": "Skinny Jeans",
+      "category": "Jeans & Trousers",
+      "price": 1999,
+      "description": "Modern skinny fit jeans. Sleek and contemporary design.",
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
+      "stock": 60,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Classic White Sneakers",
+      "category": "Footwear",
+      "price": 2499,
+      "description": "Comfortable white sneakers perfect for everyday wear. Versatile design matches any outfit.",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+      "stock": 50,
+      "featured": true
+    },
+    {
+      "id": 9,
+      "name": "Sport Running Shoes",
+      "category": "Footwear",
+      "price": 3499,
+      "description": "High-performance running shoes for athletes. Advanced cushioning for maximum comfort.",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+      "stock": 55,
+      "featured": true
+    },
+    {
+      "id": 10,
+      "name": "Casual Loafers",
+      "category": "Footwear",
+      "price": 2299,
+      "description": "Elegant loafers for casual wear. Slip-on convenience with sophisticated style.",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+      "stock": 60,
+      "featured": false
+    },
+    {
+      "id": 11,
+      "name": "Denim Jacket",
+      "category": "Outerwear",
+      "price": 3999,
+      "description": "Stylish denim jacket for all seasons. Classic design that never goes out of style.",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400",
+      "stock": 45,
+      "featured": true
+    },
+    {
+      "id": 12,
+      "name": "Leather Jacket",
+      "category": "Outerwear",
+      "price": 7999,
+      "description": "Premium leather jacket for a bold look. Genuine leather with modern cut.",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400",
+      "stock": 30,
+      "featured": true
+    },
+    {
+      "id": 13,
+      "name": "Black Leather Backpack",
+      "category": "Accessories",
+      "price": 1999.0,
+      "description": "Premium leather backpack with multiple compartments. Professional and functional.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "stock": 10,
+      "featured": false
+    },
+    {
+      "id": 14,
+      "name": "Polarized Sunglasses",
+      "category": "Accessories",
+      "price": 1499,
+      "description": "UV protection polarized sunglasses. Reduces glare for clear vision.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "stock": 60,
+      "featured": false
+    },
+    {
+      "id": 15,
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 4999,
+      "description": "Premium wireless headphones with noise cancellation. Superior sound quality with long battery life.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+      "stock": 35,
+      "featured": true
+    },
+    {
+      "id": 16,
+      "name": "Bluetooth Earbuds",
+      "category": "Electronics",
+      "price": 2999,
+      "description": "True wireless earbuds with charging case. Compact and convenient.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+      "stock": 50,
+      "featured": false
+    },
+    {
+      "id": 17,
+      "name": "Yoga Mat",
+      "category": "Sports & Fitness",
+      "price": 1299,
+      "description": "Non-slip yoga mat with extra thickness. Comfortable for all exercises.",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+      "stock": 55,
+      "featured": false
+    },
+    {
+      "id": 18,
+      "name": "Gym Bag",
+      "category": "Sports & Fitness",
+      "price": 1499,
+      "description": "Spacious gym bag with shoe compartment. Organized storage for workout gear.",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+      "stock": 45,
+      "featured": false
+    },
+    {
+      "id": 19,
+      "name": "Raj Shirt",
+      "category": "Shirt",
+      "price": 952.0,
+      "description": "Best in stock",
+      "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/shirt/1/q/m/xl-mens-formal-casual-daily-wear-plain-shirt-with-colors-original-imagxxfnhxsc2bsz.jpeg?q=90",
+      "stock": 10,
+      "featured": true,
+      "rating": 0,
+      "reviews_count": 0
+    },
+    {
+      "id": 20,
+      "name": "Raj",
+      "category": "Shirt",
+      "price": 545.0,
+      "description": "dfhjrxfnhghgcn",
+      "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/shirt/1/q/m/xl-mens-formal-casual-daily-wear-plain-shirt-with-colors-original-imagxxfnhxsc2bsz.jpeg?q=90",
+      "stock": 10,
+      "featured": true,
+      "rating": 0,
+      "reviews_count": 0
+    },
+    {
+      "id": 21,
+      "name": "Women",
+      "category": "Shirt",
+      "price": 999.0,
+      "description": "BEst",
+      "image": "https://www.swapnawedding.com/cdn/shop/files/formal_lightgreen.jpg?v=1735486298&width=1445",
+      "stock": 1,
+      "featured": false,
+      "rating": 0,
+      "reviews_count": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "username": "Amit",
+      "items": [
+        {
+          "category": "Clothing",
+          "description": "Soft premium cotton t-shirt available in multiple colors. Perfect for daily wear with breathable fabric.",
+          "featured": true,
+          "id": 1,
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+          "name": "Premium Cotton T-Shirt",
+          "price": 799,
+          "stock": 50,
+          "quantity": 1
+        },
+        {
+          "category": "Clothing",
+          "description": "Classic formal shirt perfect for office wear. Wrinkle-free fabric ensures you look sharp all day.",
+          "featured": true,
+          "id": 2,
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+          "name": "Formal Dress Shirt",
+          "price": 1499,
+          "stock": 55,
+          "quantity": 1
+        },
+        {
+          "category": "Clothing",
+          "description": "Comfortable polo shirt for casual outings. Features a modern fit and stylish design.",
+          "featured": true,
+          "id": 3,
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+          "name": "Casual Polo Shirt",
+          "price": 1199,
+          "stock": 60,
+          "quantity": 1
+        },
+        {
+          "category": "Jeans & Trousers",
+          "description": "Comfortable slim fit denim jeans. Modern cut that flatters your silhouette.",
+          "featured": true,
+          "id": 5,
+          "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400",
+          "name": "Slim Fit Jeans",
+          "price": 1899,
+          "stock": 50,
+          "quantity": 1
+        }
+      ],
+      "total": 5446,
+      "shipping_address": {
+        "name": "Raj",
+        "email": "ehgr@gmail.com",
+        "phone": "5445452",
+        "address": "majra",
+        "city": "neemrana",
+        "pincode": "301703"
+      },
+      "status": "on the way",
+      "created_at": "2025-10-06T05:22:18.257180"
+    },
+    {
+      "id": 2,
+      "username": "Amit",
+      "items": [
+        {
+          "id": 17,
+          "name": "Yoga Mat",
+          "price": 1299,
+          "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+          "quantity": 1,
+          "stock": 55
+        },
+        {
+          "id": 14,
+          "name": "Polarized Sunglasses",
+          "price": 1499,
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+          "quantity": 1,
+          "stock": 60
+        },
+        {
+          "id": 2,
+          "name": "Formal Dress Shirt",
+          "price": 1499,
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+          "quantity": 1,
+          "stock": 55
+        }
+      ],
+      "total": 4297,
+      "shipping_address": {
+        "name": "Raj",
+        "email": "admin@admin.com",
+        "address": "majra",
+        "city": "neemrana",
+        "state": "Rajasthan",
+        "zip": "301703",
+        "phone": "7326896819"
+      },
+      "status": "delivered",
+      "created_at": "2025-10-06T05:37:26.346981"
+    },
+    {
+      "id": 3,
+      "username": "Amit",
+      "items": [
+        {
+          "id": 19,
+          "name": "Raj Shirt",
+          "price": 952,
+          "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/shirt/1/q/m/xl-mens-formal-casual-daily-wear-plain-shirt-with-colors-original-imagxxfnhxsc2bsz.jpeg?q=90",
+          "quantity": 1,
+          "stock": 10
+        }
+      ],
+      "total": 1051,
+      "shipping_address": {
+        "name": "Raj",
+        "email": "admin@admin.com",
+        "address": "majra",
+        "city": "neemrana",
+        "state": "Rajasthan",
+        "zip": "301703",
+        "phone": "7326896819"
+      },
+      "status": "delivered",
+      "created_at": "2025-10-06T12:43:45.692894"
+    }
+  ],
+  "wishlists": {
+    "Amit": [
+      17,
+      19
+    ]
+  },
+  "reviews": {
+    "12": [
+      {
+        "username": "Raj",
+        "rating": 5,
+        "comment": "Great Product",
+        "created_at": "2025-10-06T12:09:52.281550"
+      }
+    ],
+    "19": [
+      {
+        "username": "Raj",
+        "rating": 5,
+        "comment": "Best",
+        "created_at": "2025-10-06T12:22:16.039733"
+      }
+    ]
+  },
+  "notifications": {
+    "Amit": [
+      {
+        "id": 1,
+        "message": "Order #2 placed successfully",
+        "type": "success",
+        "read": false,
+        "created_at": "2025-10-06T05:37:26.346994"
+      },
+      {
+        "id": 2,
+        "message": "Order #3 placed successfully",
+        "type": "success",
+        "read": false,
+        "created_at": "2025-10-06T12:43:45.692894"
+      }
+    ]
+  }
+}
